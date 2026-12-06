@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "Confucian Ethics for Human–AI Relations"
+message: "Please cite this edited volume as below. Jooya Wong is the editor, not the author of all chapters."
+type: book
+authors:
+  - family-names: Wong
+    given-names: Jooya
+    orcid: "https://orcid.org/0009-0008-1275-2935"
+    role: editor
+publisher:
+  name: "JOYOUS FUTURE"
+  city: "Kington"
+  country: GB
+  website: "https://joyousfuture.org"
+isbn: "978-1-995995-00-7"
+edition: "1st"
+date-released: "2026-09-30"
+abstract: "This edited volume explores the ethical and philosophical foundations of human–AI relations through Confucian philosophy and contemporary interdisciplinary scholarship. Bringing together 21 selected scholarly papers and original editorial contributions, it examines relational responsibility, moral agency, social roles, trust, care, and accountability in the context of artificial intelligence."
+keywords:
+  - "Confucian Ethics"
+  - "Artificial Intelligence"
+  - "Relational Responsibility"
+  - "Human–AI Relations"
+  - "AI Governance"
+  - "Moral Philosophy"
+  - "Moral Agency"
+  - "Relational Ethics"
+  - "Confucian Relational Responsibility Framework (CRR)"
+license: LicenseRef-Mixed-Rights
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24893700"
+    description: "Zenodo archival version DOI (not the official publication DOI)"
+  - type: url
+    value: "https://zenodo.org/records/24893700"
+url: "https://zenodo.org/records/24893700"
